@@ -1,1 +1,13 @@
-{"apkUrl":"https://github.com/dxbd6/hayat-os/releases/download/v1.0.0/HayatOS-1.0.0-final.apk","changelogBn":"HAYAT OS 1.0.0 ফাইনাল সংস্করণ","changelogEn":"HAYAT OS 1.0.0 final release","minVersionCode":0,"packageName":"com.hayat.os","releaseDate":"2026-12-11","sha256":"01b3080fc5ac81065031a7ba64cd0ba937cd301b97694b80e9bc7ba139da9356","sizeBytes":24523644,"status":"stable","versionCode":36,"versionName":"1.0.0"}
+{
+  "apkUrl": "https://github.com/dxbd6/hayat-os/releases/download/v1.0.6/HayatOS-1.0.6.apk",
+  "changelogBn": "সংস্করণ দেখানোর ভুল ঠিক: এখন সব জায়গায় ফোনে আসলে ইনস্টল করা সংস্করণই দেখাবে। আপডেটের manifest লিংক আগে থেকে বসানো থাকবে, github.com-এর blob লিংক দিলে নিজে থেকেই raw লিংকে বদলে যাবে।",
+  "changelogEn": "Version display fixed: everywhere now shows the version actually installed on the phone. The update manifest link is prefilled, and a github.com blob link is converted to the raw link automatically.",
+  "minVersionCode": 0,
+  "packageName": "com.hayat.os",
+  "releaseDate": "2026-12-13",
+  "sha256": "18e1fc6a5872c16ed2532173117b88b80ee3a9934a06a4d6e2d4a2c645a8478a",
+  "sizeBytes": 24940774,
+  "status": "stable",
+  "versionCode": 42,
+  "versionName": "1.0.6"
+}
